@@ -215,21 +215,12 @@ flask run --host=0.0.0.0 --port=5000
 - Configure HTTPS and security headers
 - Set up monitoring and logging infrastructure
 
-## Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on:
-- Code style and standards
-- Testing requirements
-- Pull request process
-- Issue reporting
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Support & Documentation
 
-- **Full Documentation**: [docs/Project_Documentation.md](docs/Project_Documentation.md)
 - **API Reference**: Available in the `/docs` directory
 - **Issue Tracking**: GitHub Issues
 - **Discussions**: GitHub Discussions
